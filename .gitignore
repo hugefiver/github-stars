@@ -3,6 +3,7 @@ node_modules/
 .env
 /docs/
 /dist/
+/action/.build/
 /data/
 
 # npm lock file (project uses pnpm)
